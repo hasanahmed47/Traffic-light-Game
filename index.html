@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="image">
+
+     <div class="car">
+      <img src="car-svgrepo-com.svg" id="car-svg" alt="Car">
+     </div>
+  
+      <div class="buttons">
+      <button onclick="startCar()"><b>START</b></button>
+      <button onclick="stopCar()"><b>STOP</b></button>
+      </div>
+
+      <div class="signal">
+      <button id="red" class="light red" onclick="stopcar()"></button>
+      <div id="yellow" class="light yellow"></div>
+      <button id="green" class="light green" onclick="start()"></button>
+      </div>
+  </div>
+
+
+  <script src="app.js"></script>
+</body>
+</html>
